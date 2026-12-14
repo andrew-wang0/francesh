@@ -160,7 +160,7 @@ export const experience: PortfolioEntry[] = [
     id: "uci-solar-car",
     title: "UCI Solar Car",
     description: "Ran stress and impact tests on the chassis to pass ASC regulations.",
-    dates: "2024 — 2025",
+    dates: "2024",
     category: "Collegiate Project",
     image: "/images/uci-solar-car/thumbnail.png",
     imageAlt: "UCI Solar Car thumbnail",
