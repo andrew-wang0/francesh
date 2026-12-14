@@ -105,7 +105,7 @@ export const experience: PortfolioEntry[] = [
     description: "Photos from my NASA internship.",
     dates: "2026",
     category: "Internship",
-    image: "/images/nasa-internship/thumbnail.png",
+    image: "/images/nasa-internship/thumbnail.svg",
     imageAlt: "NASA logo",
     media: [
       { src: nasa0, alt: "A group of people gathered around a table" },
