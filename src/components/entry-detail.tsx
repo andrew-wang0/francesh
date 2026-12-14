@@ -1,15 +1,11 @@
 import Image from "next/image";
-import Link from "next/link";
-import { PiArrowLeft } from "react-icons/pi";
+import { GalleryReturn } from "@/components/gallery-return";
 import type { PortfolioEntry, sections } from "@/data/portfolio";
 
 export function EntryDetail({ entry, section }: { entry: PortfolioEntry; section: (typeof sections)[number] }) {
   return (
     <article className="space-y-8">
-      <Link href={section.href} className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground">
-        <PiArrowLeft aria-hidden="true" />
-        Return to {section.label}
-      </Link>
+      <GalleryReturn href={section.href} label={section.label} />
       <h2 className="text-2xl font-semibold">{entry.title}</h2>
       <div aria-label={`${entry.title} media gallery`} className="columns-1 gap-6 sm:columns-2 lg:columns-3">
         {entry.media?.map((media) => (
