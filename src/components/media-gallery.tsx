@@ -51,10 +51,13 @@ export function MediaGallery({ title, media }: { title: string; media: Portfolio
           if (event.key === "ArrowLeft") setSelected((current) => current === null ? null : Math.max(0, current - 1));
           if (event.key === "ArrowRight") setSelected((current) => current === null ? null : Math.min(media.length - 1, current + 1));
         }}
-        className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none bg-black/90 p-4 text-white backdrop:bg-black/90 sm:p-6"
+        className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none bg-transparent p-4 text-white backdrop:bg-black/75 sm:p-6"
       >
         {item && selected !== null && (
           <div className="flex h-full w-full items-center justify-center gap-2 sm:gap-4">
+            <p aria-live="polite" className="absolute top-6 left-1/2 -translate-x-1/2 text-sm text-white">
+              {selected + 1} / {media.length}
+            </p>
             <button type="button" aria-label="Close media viewer" onClick={() => dialogRef.current?.close()} className={`${buttonClass} absolute top-4 right-4 z-10`}>
               <PiX size={22} aria-hidden="true" />
             </button>
