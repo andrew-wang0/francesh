@@ -48,7 +48,7 @@ export const profile = {
 // All entries are placeholders. Replace these with Frances's experience and interests.
 export const experience: PortfolioEntry[] = [
   {
-    id: "studio-north",
+    id: "ket-rocket-project",
     title: "Ket Rocket Project",
     description: "Exploring new ways to bring people and ideas together through thoughtful digital experiences.",
     dates: "2026 — Present",
