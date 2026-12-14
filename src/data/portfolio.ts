@@ -199,7 +199,7 @@ export const random: PortfolioEntry[] = [
   },
   {
     id: "fruit-launcher",
-    title: "Fruit Launcher",
+    title: "Fruit Launching Trebuchet",
     description: "A fruit launcher project.",
     dates: "2025",
     category: "Individual Project",
