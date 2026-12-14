@@ -18,10 +18,9 @@ import randomOcean from "../../public/images/galleries/random-ocean.jpg";
 import randomHills from "../../public/images/galleries/random-hills.jpg";
 import randomForest from "../../public/images/galleries/random-forest.jpg";
 
-export type PortfolioMedia = {
-  src: StaticImageData;
-  alt: string;
-};
+export type PortfolioMedia =
+  | { src: StaticImageData; alt: string }
+  | { src: string; alt: string };
 
 export type PortfolioEntry = {
   id: string;
@@ -71,6 +70,8 @@ export const experience: PortfolioEntry[] = [
       { src: ket1626, alt: "Close-up of a round machined metal component" },
       { src: ket1622, alt: "A metal tubing assembly laid out on the floor" },
       { src: ket5075, alt: "Laptop showing project information at a test site" },
+      { src: "/images/ket-rocket/12.mp4", alt: "Ket Rocket Project video" },
+      { src: "/images/ket-rocket/13.mp4", alt: "Ket Rocket Project test video" },
     ],
   },
   {
