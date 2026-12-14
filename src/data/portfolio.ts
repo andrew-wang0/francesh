@@ -1,5 +1,4 @@
 import type { StaticImageData } from "next/image";
-import ketThumbnail from "../../public/images/ket-rocket/0.jpg";
 import ket1622 from "../../public/images/ket-rocket/10.jpg";
 import ket1626 from "../../public/images/ket-rocket/9.jpg";
 import ket2425 from "../../public/images/ket-rocket/5.jpg";
@@ -87,7 +86,7 @@ export const experience: PortfolioEntry[] = [
     image: "/images/ket-rocket/thumbnail.png",
     imageAlt: "Rocket project equipment at an outdoor test site",
     media: [
-      { src: ketThumbnail, alt: "Rocket project equipment at an outdoor test site" },
+      { src: "/images/ket-rocket/12.mp4", alt: "Ket Rocket Project video" },
       { src: ket3893, alt: "Team members with rocket test equipment outdoors" },
       { src: ket3892, alt: "Circular metal rocket component on a test stand" },
       { src: ket7628, alt: "Machined metal rocket components on a workbench" },
@@ -99,7 +98,6 @@ export const experience: PortfolioEntry[] = [
       { src: ket1626, alt: "Close-up of a round machined metal component" },
       { src: ket1622, alt: "A metal tubing assembly laid out on the floor" },
       { src: ket5075, alt: "Laptop showing project information at a test site" },
-      { src: "/images/ket-rocket/12.mp4", alt: "Ket Rocket Project video" },
       { src: "/images/ket-rocket/13.mp4", alt: "Ket Rocket Project test video" },
     ],
   },
