@@ -14,7 +14,7 @@ export function EntryDetail({ entry, section }: { entry: PortfolioEntry; section
         {entry.media?.map((media) => (
           <figure key={typeof media.src === "string" ? media.src : media.src.src} className="mb-6 break-inside-avoid-column">
             {typeof media.src === "string" ? (
-              <video src={media.src} aria-label={media.alt} autoPlay loop muted playsInline preload="metadata" className="h-auto w-full rounded-xs" />
+              <video src={media.src} aria-label={media.alt} autoPlay loop muted playsInline controls preload="metadata" className="h-auto w-full rounded-xs" />
             ) : (
               <Image
                 src={media.src}
