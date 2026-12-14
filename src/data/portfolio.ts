@@ -56,6 +56,7 @@ export type PortfolioEntry = {
   id: string;
   title: string;
   description: string;
+  descriptionNote?: string;
   dates: string;
   category?: string;
   image: string;
@@ -80,7 +81,8 @@ export const experience: PortfolioEntry[] = [
   {
     id: "ket-rocket-project",
     title: '"Ket" Rocket Project',
-    description: "Exploring new ways to bring people and ideas together through thoughtful digital experiences.",
+    description: "Built a liquid ethanol gaseous oxygen rocket engine!",
+    descriptionNote: "In honor of Charles (Ket)tering.",
     dates: "2026 — Present",
     category: "Individual Project",
     image: "/images/ket-rocket/thumbnail.png",
@@ -104,7 +106,7 @@ export const experience: PortfolioEntry[] = [
   {
     id: "nasa-internship",
     title: "NASA Internship",
-    description: "Photos from my NASA internship.",
+    description: "Created Python programs and aided test campaigns for NASA rotorcrafts.",
     dates: "2026",
     category: "Internship",
     image: "/images/nasa-internship/thumbnail.svg",
@@ -124,7 +126,7 @@ export const experience: PortfolioEntry[] = [
   {
     id: "uci-rocket-project",
     title: "UCI Rocket Project",
-    description: "Photos and videos from UCI Rocket Project.",
+    description: "Design test systems for UCI's Rocket Project",
     dates: "2024 — 2025",
     category: "Collegiate Project",
     image: "/images/uci-rocket-project/0.jpg",
@@ -154,7 +156,7 @@ export const experience: PortfolioEntry[] = [
   {
     id: "uci-solar-car",
     title: "UCI Solar Car",
-    description: "A project with UCI Solar Car.",
+    description: "Ran stress and impact tests on the chassis to pass ASC regulations.",
     dates: "2024 — 2025",
     category: "Collegiate Project",
     image: "/images/uci-solar-car/thumbnail.png",
@@ -170,7 +172,7 @@ export const random: PortfolioEntry[] = [
   {
     id: "rocket-arm-wrestling-device",
     title: "Rocket Arm Wrestling Device",
-    description: "A rocket-powered arm wrestling device.",
+    description: "Created device to arm wrestle solid motor rockets.",
     dates: "2021",
     category: "Individual Project",
     image: "/images/rocket-arm-wrestling-device/0.jpg",
@@ -183,7 +185,7 @@ export const random: PortfolioEntry[] = [
   {
     id: "3-roll-grinder",
     title: "3 Roll Grinder",
-    description: "A three-roll grinder project.",
+    description: "Built heating and cooling system to increase a 3 roll grinder machine lifespan.",
     dates: "2025",
     category: "Individual Project",
     image: "/images/3-roll-grinder/0.jpg",
@@ -198,7 +200,7 @@ export const random: PortfolioEntry[] = [
   {
     id: "fruit-launcher",
     title: "Fruit Launching Trebuchet",
-    description: "A fruit launcher project.",
+    description: "Built a trebuchet to launch watermelons and other fruits.",
     dates: "2021",
     category: "Individual Project",
     image: "/images/fruit-launcher/0.jpg",

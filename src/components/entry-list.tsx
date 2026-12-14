@@ -28,7 +28,10 @@ export function EntryList({ entries, section }: { entries: PortfolioEntry[]; sec
                   {entry.title}
                 </Link>
               </h2>
-              <p className="text-base leading-tight text-pretty text-muted-foreground">{entry.description}</p>
+              <p className="text-base leading-tight text-pretty text-muted-foreground">
+                {entry.description}
+                {entry.descriptionNote && <><br /><em>{entry.descriptionNote}</em></>}
+              </p>
             </div>
             <Link
               data-entry-link
