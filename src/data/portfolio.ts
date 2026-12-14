@@ -21,6 +21,7 @@ import nasa6 from "../../public/images/nasa-internship/6.jpg";
 import nasa7 from "../../public/images/nasa-internship/7.jpg";
 import nasa8 from "../../public/images/nasa-internship/8.jpg";
 import solar0 from "../../public/images/uci-solar-car/0.png";
+import solarThumbnail from "../../public/images/uci-solar-car/thumbnail.png";
 import uci0 from "../../public/images/uci-rocket-project/0.jpg";
 import uci1 from "../../public/images/uci-rocket-project/1.jpg";
 import uci2 from "../../public/images/uci-rocket-project/2.jpg";
@@ -161,6 +162,7 @@ export const experience: PortfolioEntry[] = [
     image: "/images/uci-solar-car/thumbnail.png",
     imageAlt: "UCI Solar Car thumbnail",
     media: [
+      { src: solarThumbnail, alt: "UCI Solar Car" },
       { src: solar0, alt: "Structural analysis of a solar car chassis" },
     ],
   },
