@@ -6,8 +6,8 @@ export function SiteHeader() {
   return (
     <header className="relative isolate h-[33dvh] w-full overflow-hidden">
       <Image
-        src="/images/landscape.jpg"
-        alt="Mountain ridges and a green valley under a cloudy blue sky"
+        src="/images/header-space.jpg"
+        alt="Sunrise over the Earth's horizon from space"
         fill
         priority
         sizes="100vw"
