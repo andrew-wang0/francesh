@@ -11,7 +11,7 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
-  title: { default: "Frances Hsueh", template: "%s | Frances Hsueh" },
+  title: "Frances Hsueh",
   description: "The personal portfolio of Frances Hsueh. Experience, interests, and things made along the way.",
 };
 
