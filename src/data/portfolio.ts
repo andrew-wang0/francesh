@@ -1,18 +1,18 @@
 import type { StaticImageData } from "next/image";
 import coast from "../../public/images/coast.jpg";
 import landscape from "../../public/images/landscape.jpg";
-import ketThumbnail from "../../public/images/ket-rocket/ket_thumbnail.jpg";
-import ket1622 from "../../public/images/ket-rocket/img_1622.jpg";
-import ket1626 from "../../public/images/ket-rocket/img_1626.jpg";
-import ket2425 from "../../public/images/ket-rocket/img_2425.jpg";
-import ket2690 from "../../public/images/ket-rocket/img_2690.jpg";
-import ket3107 from "../../public/images/ket-rocket/img_3107.jpg";
-import ket3109 from "../../public/images/ket-rocket/img_3109.jpg";
-import ket3116 from "../../public/images/ket-rocket/img_3116.jpg";
-import ket3892 from "../../public/images/ket-rocket/img_3892.jpg";
-import ket3893 from "../../public/images/ket-rocket/img_3893.jpg";
-import ket5075 from "../../public/images/ket-rocket/img_5075.jpg";
-import ket7628 from "../../public/images/ket-rocket/img_7628.jpg";
+import ketThumbnail from "../../public/images/ket-rocket/0.jpg";
+import ket1622 from "../../public/images/ket-rocket/10.jpg";
+import ket1626 from "../../public/images/ket-rocket/9.jpg";
+import ket2425 from "../../public/images/ket-rocket/5.jpg";
+import ket2690 from "../../public/images/ket-rocket/8.jpg";
+import ket3107 from "../../public/images/ket-rocket/7.jpg";
+import ket3109 from "../../public/images/ket-rocket/6.jpg";
+import ket3116 from "../../public/images/ket-rocket/4.jpg";
+import ket3892 from "../../public/images/ket-rocket/2.jpg";
+import ket3893 from "../../public/images/ket-rocket/1.jpg";
+import ket5075 from "../../public/images/ket-rocket/11.jpg";
+import ket7628 from "../../public/images/ket-rocket/3.jpg";
 import randomLake from "../../public/images/galleries/random-lake.jpg";
 import randomOcean from "../../public/images/galleries/random-ocean.jpg";
 import randomHills from "../../public/images/galleries/random-hills.jpg";
@@ -31,6 +31,7 @@ export type PortfolioEntry = {
   category?: string;
   image: string;
   imageAlt: string;
+  galleryDirection?: "ltr" | "rtl";
 } & (
   | { href: string; media?: never }
   | { href?: never; media: PortfolioMedia[] }
@@ -54,7 +55,8 @@ export const experience: PortfolioEntry[] = [
     description: "Exploring new ways to bring people and ideas together through thoughtful digital experiences.",
     dates: "2026 — Present",
     category: "Full-time",
-    image: "/images/ket-rocket/ket_thumbnail.jpg",
+    image: "/images/ket-rocket/thumbnail.png",
+    galleryDirection: "rtl",
     imageAlt: "Rocket project equipment at an outdoor test site",
     media: [
       { src: ketThumbnail, alt: "Rocket project equipment at an outdoor test site" },

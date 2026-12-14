@@ -10,7 +10,7 @@ export function EntryDetail({ entry, section }: { entry: PortfolioEntry; section
         <FaArrowLeft aria-hidden="true" />
         Return to {section.label}
       </Link>
-      <div aria-label={`${entry.title} media gallery`} className="columns-1 gap-6 sm:columns-2 lg:columns-3">
+      <div aria-label={`${entry.title} media gallery`} dir={entry.galleryDirection} className="columns-1 gap-6 sm:columns-2 lg:columns-3">
         {entry.media?.map((media) => (
           <figure key={media.src.src} className="mb-6 break-inside-avoid-column">
             <Image
