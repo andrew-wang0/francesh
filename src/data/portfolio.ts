@@ -1,6 +1,4 @@
 import type { StaticImageData } from "next/image";
-import coast from "../../public/images/coast.jpg";
-import landscape from "../../public/images/landscape.jpg";
 import ketThumbnail from "../../public/images/ket-rocket/0.jpg";
 import ket1622 from "../../public/images/ket-rocket/10.jpg";
 import ket1626 from "../../public/images/ket-rocket/9.jpg";
@@ -40,10 +38,15 @@ import uci13 from "../../public/images/uci-rocket-project/13.jpg";
 import uci14 from "../../public/images/uci-rocket-project/14.jpg";
 import uci15 from "../../public/images/uci-rocket-project/15.jpg";
 import uci16 from "../../public/images/uci-rocket-project/16.jpg";
-import randomLake from "../../public/images/galleries/random-lake.jpg";
-import randomOcean from "../../public/images/galleries/random-ocean.jpg";
-import randomHills from "../../public/images/galleries/random-hills.jpg";
-import randomForest from "../../public/images/galleries/random-forest.jpg";
+
+import arm0 from "../../public/images/rocket-arm-wrestling-device/0.jpg";
+import arm1 from "../../public/images/rocket-arm-wrestling-device/1.jpg";
+import grinder0 from "../../public/images/3-roll-grinder/0.jpg";
+import grinder1 from "../../public/images/3-roll-grinder/1.jpg";
+import grinder2 from "../../public/images/3-roll-grinder/2.jpg";
+import grinder3 from "../../public/images/3-roll-grinder/3.jpg";
+import launcher0 from "../../public/images/fruit-launcher/0.jpg";
+import launcher1 from "../../public/images/fruit-launcher/1.jpg";
 
 export type PortfolioMedia =
   | { src: StaticImageData; alt: string }
@@ -165,31 +168,45 @@ export const experience: PortfolioEntry[] = [
 
 export const random: PortfolioEntry[] = [
   {
-    id: "somewhere-along-the-way",
-    title: "Somewhere Along the Way",
-    description: "A growing collection of photographs from slow walks and little detours.",
+    id: "rocket-arm-wrestling-device",
+    title: "Rocket Arm Wrestling Device",
+    description: "A rocket-powered arm wrestling device.",
     dates: "2026",
-    category: "Photography",
-    image: "/images/coast.jpg",
-    imageAlt: "Ocean waves rolling onto a sandy beach at sunset",
+    category: "Individual Project",
+    image: "/images/rocket-arm-wrestling-device/0.jpg",
+    imageAlt: "Rocket arm wrestling device being tested outdoors",
     media: [
-      { src: coast, alt: "Waves reaching a sandy beach at sunset" },
-      { src: randomLake, alt: "Mountain scenery reflected in a still lake" },
-      { src: randomOcean, alt: "Waves moving across a blue ocean" },
-      { src: landscape, alt: "A mountain valley framed by evergreens" },
-      { src: randomHills, alt: "The sun setting over layers of distant mountain ridges" },
-      { src: randomForest, alt: "Sunlight falling through a dense green forest" },
+      { src: arm0, alt: "A person testing a rocket arm wrestling device outdoors" },
+      { src: arm1, alt: "A person standing beside an arm wrestling device outdoors" },
     ],
   },
   {
-    id: "notes-from-the-weekend",
-    title: "Notes from the Weekend",
-    description: "Small experiments, new recipes, and things made just for the fun of it.",
+    id: "3-roll-grinder",
+    title: "3 Roll Grinder",
+    description: "A three-roll grinder project.",
     dates: "2025",
-    category: "Personal collection",
-    image: "/images/coffee.jpg",
-    imageAlt: "Coffee brewing equipment on a cafe counter",
-    href: "https://example.com",
+    category: "Individual Project",
+    image: "/images/3-roll-grinder/0.jpg",
+    imageAlt: "Three-roll grinder on a workbench",
+    media: [
+      { src: grinder0, alt: "Three-roll grinder on a workbench" },
+      { src: grinder1, alt: "Three-roll grinder next to a container on a workbench" },
+      { src: grinder2, alt: "An electric motor installed in a grinder" },
+      { src: grinder3, alt: "Close-up of the grinder's motor and pulley" },
+    ],
+  },
+  {
+    id: "fruit-launcher",
+    title: "Fruit Launcher",
+    description: "A fruit launcher project.",
+    dates: "2025",
+    category: "Individual Project",
+    image: "/images/fruit-launcher/0.jpg",
+    imageAlt: "A fruit launcher outdoors",
+    media: [
+      { src: launcher0, alt: "A fruit launcher standing in a parking lot" },
+      { src: launcher1, alt: "Two people working on a wooden launcher outdoors" },
+    ],
   },
 ];
 
