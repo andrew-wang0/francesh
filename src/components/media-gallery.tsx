@@ -54,18 +54,15 @@ export function MediaGallery({ title, media }: { title: string; media: Portfolio
         className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none bg-transparent p-4 text-white backdrop:bg-black/75 sm:p-6"
       >
         {item && selected !== null && (
-          <div className="flex h-full w-full items-center justify-center gap-2 sm:gap-4">
-            <p aria-live="polite" className="absolute top-6 left-1/2 -translate-x-1/2 text-sm text-white">
-              {selected + 1} / {media.length}
-            </p>
-            <button type="button" aria-label="Close media viewer" onClick={() => dialogRef.current?.close()} className={`${buttonClass} absolute top-4 right-4 z-10`}>
+          <div onClick={() => dialogRef.current?.close()} className="flex h-full w-full items-center justify-center gap-2 sm:gap-4">
+            <button type="button" aria-label="Close media viewer" onClick={(event) => { event.stopPropagation(); dialogRef.current?.close(); }} className={`${buttonClass} absolute top-4 right-4 z-10`}>
               <PiX size={22} aria-hidden="true" />
             </button>
             <div className="flex min-w-0 flex-1 items-center justify-center">
               {typeof item.src === "string" ? (
-                <video key={item.src} src={item.src} aria-label={item.alt} autoPlay loop muted playsInline controls className="max-h-[80dvh] max-w-full rounded-xs" />
+                <video key={item.src} src={item.src} aria-label={item.alt} onClick={(event) => event.stopPropagation()} autoPlay loop muted playsInline controls className="max-h-[80dvh] max-w-full rounded-xs" />
               ) : (
-                <Image src={item.src} alt={item.alt} sizes="100vw" className="h-auto max-h-[80dvh] w-auto max-w-full rounded-xs object-contain" />
+                <Image src={item.src} alt={item.alt} onClick={(event) => event.stopPropagation()} sizes="100vw" className="h-auto max-h-[80dvh] w-auto max-w-full rounded-xs object-contain" />
               )}
             </div>
           </div>
