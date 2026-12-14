@@ -10,8 +10,9 @@ export function SiteHeader() {
         alt="Sunrise over the Earth's horizon from space"
         fill
         priority
+        draggable={false}
         sizes="100vw"
-        className="-z-20 object-cover object-[50%_55%]"
+        className="pointer-events-none -z-20 object-cover object-[50%_55%] select-none"
       />
       <div className="pointer-events-none absolute inset-0 -z-10 bg-linear-to-b from-transparent from-25% to-background" />
       <div className="absolute top-6 right-6 flex items-center gap-5 text-foreground [&_a]:rounded-sm [&_a]:outline-offset-2 [&_a]:transition-colors [&_a]:duration-200 [&_a:hover]:text-muted-foreground [&_a:focus-visible]:text-muted-foreground">
