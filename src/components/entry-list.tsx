@@ -8,7 +8,7 @@ export function EntryList({ entries, section }: { entries: PortfolioEntry[]; sec
   return (
     <EntryClickHint key={section}>
     <ul className="space-y-8">
-      {entries.map((entry, index) => {
+      {entries.map((entry) => {
         const href = getEntryHref(entry, section);
         const external = Boolean(entry.href);
 
@@ -45,12 +45,10 @@ export function EntryList({ entries, section }: { entries: PortfolioEntry[]; sec
                 sizes="(min-width: 1024px) 350px, (min-width: 640px) 50vw, 100vw"
                 className="object-cover object-center transition-[filter] duration-200 ease-in-out group-hover:brightness-75 motion-reduce:transition-none"
               />
-              {section === "experience" && index === 0 && (
-                <span data-click-hint aria-hidden="true" className="pointer-events-none absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-xs bg-black/80 px-3 py-1.5 text-sm font-medium text-white shadow-lg motion-safe:animate-pulse">
-                  <PiCursorClick className="size-4" />
-                  Click
-                </span>
-              )}
+              <span data-click-hint aria-hidden="true" className="pointer-events-none absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-xs bg-black/80 px-3 py-1.5 text-sm font-medium text-white shadow-lg motion-safe:animate-pulse">
+                <PiCursorClick className="size-4" />
+                Click
+              </span>
             </Link>
           </li>
         );
