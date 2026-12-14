@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import { PiCaretLeft, PiCaretRight, PiX } from "react-icons/pi";
+import { PiX } from "react-icons/pi";
 import type { PortfolioMedia } from "@/data/portfolio";
 
 export function MediaGallery({ title, media }: { title: string; media: PortfolioMedia[] }) {
@@ -61,9 +61,6 @@ export function MediaGallery({ title, media }: { title: string; media: Portfolio
             <button type="button" aria-label="Close media viewer" onClick={() => dialogRef.current?.close()} className={`${buttonClass} absolute top-4 right-4 z-10`}>
               <PiX size={22} aria-hidden="true" />
             </button>
-            <button type="button" aria-label="Previous media" disabled={selected === 0} onClick={() => setSelected(selected - 1)} className={buttonClass}>
-              <PiCaretLeft size={24} aria-hidden="true" />
-            </button>
             <div className="flex min-w-0 flex-1 items-center justify-center">
               {typeof item.src === "string" ? (
                 <video key={item.src} src={item.src} aria-label={item.alt} autoPlay loop muted playsInline controls className="max-h-[80dvh] max-w-full rounded-xs" />
@@ -71,9 +68,6 @@ export function MediaGallery({ title, media }: { title: string; media: Portfolio
                 <Image src={item.src} alt={item.alt} sizes="100vw" className="h-auto max-h-[80dvh] w-auto max-w-full rounded-xs object-contain" />
               )}
             </div>
-            <button type="button" aria-label="Next media" disabled={selected === media.length - 1} onClick={() => setSelected(selected + 1)} className={buttonClass}>
-              <PiCaretRight size={24} aria-hidden="true" />
-            </button>
           </div>
         )}
       </dialog>
