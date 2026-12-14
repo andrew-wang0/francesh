@@ -1,6 +1,6 @@
 # Repository instructions
 
-- Commit and push directly to `main`. Do not create pull requests.
+- After every user request that changes this repository, automatically commit and push the completed changes directly to `main` without asking for confirmation. Do not create pull requests. If there are no changes, confirm the working tree is clean and `main` is synced; do not create an empty commit.
 - Use standard Next.js App Router, TypeScript, and Tailwind CSS 4.
 - Keep the implementation simple and maintainable. Store portfolio content in `src/data/portfolio.ts`.
 - Preserve the reference portfolio's spacing, typography, responsive layout, and colors. Simplify class implementation only when it preserves the styling. Placeholder entry links use `https://example.com`.
