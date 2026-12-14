@@ -3,7 +3,6 @@ import ket1622 from "../../public/images/ket-rocket/10.jpg";
 import ket1626 from "../../public/images/ket-rocket/9.jpg";
 import ket2425 from "../../public/images/ket-rocket/5.jpg";
 import ket2690 from "../../public/images/ket-rocket/8.jpg";
-import ket3107 from "../../public/images/ket-rocket/7.jpg";
 import ket3109 from "../../public/images/ket-rocket/6.jpg";
 import ket3116 from "../../public/images/ket-rocket/4.jpg";
 import ket3892 from "../../public/images/ket-rocket/2.jpg";
@@ -98,7 +97,6 @@ export const experience: PortfolioEntry[] = [
       { src: ket3116, alt: "A metal component mounted in a testing machine" },
       { src: "/images/ket-rocket/13.mp4", alt: "Ket Rocket Project servo video", width: 9, height: 16 },
       { src: ket3109, alt: "Working on a circuit with connected wires" },
-      { src: ket3107, alt: "Electronics connected to a bench power supply" },
       { src: "/images/ket-rocket/15.mp4", alt: "Ket Rocket Project video", width: 9, height: 16 },
       { src: ket2690, alt: "A black support frame on a workbench" },
       { src: ket1626, alt: "Close-up of a round machined metal component" },
