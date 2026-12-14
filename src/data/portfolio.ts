@@ -22,6 +22,7 @@ import nasa5 from "../../public/images/nasa-internship/5.jpg";
 import nasa6 from "../../public/images/nasa-internship/6.jpg";
 import nasa7 from "../../public/images/nasa-internship/7.jpg";
 import nasa8 from "../../public/images/nasa-internship/8.jpg";
+import solar0 from "../../public/images/uci-solar-car/0.png";
 import uci0 from "../../public/images/uci-rocket-project/0.jpg";
 import uci1 from "../../public/images/uci-rocket-project/1.jpg";
 import uci2 from "../../public/images/uci-rocket-project/2.jpg";
@@ -146,6 +147,18 @@ export const experience: PortfolioEntry[] = [
       { src: uci16, alt: "A rocket on a launch stand outdoors" },
       { src: "/images/uci-rocket-project/17.mp4", alt: "UCI Rocket Project video" },
       { src: "/images/uci-rocket-project/18.mp4", alt: "UCI Rocket Project test video" },
+    ],
+  },
+  {
+    id: "uci-solar-car",
+    title: "UCI Solar Car",
+    description: "A project with UCI Solar Car.",
+    dates: "2024 — 2025",
+    category: "Project",
+    image: "/images/uci-solar-car/thumbnail.png",
+    imageAlt: "UCI Solar Car thumbnail",
+    media: [
+      { src: solar0, alt: "Structural analysis of a solar car chassis" },
     ],
   },
 ];
