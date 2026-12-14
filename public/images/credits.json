@@ -22,5 +22,37 @@
   "coffee.jpg": {
     "source": "https://images.unsplash.com/photo-1442512595331-e89e73853f31",
     "provider": "Unsplash"
+  },
+  "galleries/studio-space.jpg": {
+    "source": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&h=1200&q=85",
+    "provider": "Unsplash"
+  },
+  "galleries/studio-workplace.jpg": {
+    "source": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&h=650&q=85",
+    "provider": "Unsplash"
+  },
+  "galleries/studio-details.jpg": {
+    "source": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&h=1100&q=85",
+    "provider": "Unsplash"
+  },
+  "galleries/studio-coffee.jpg": {
+    "source": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&h=900&q=85",
+    "provider": "Unsplash"
+  },
+  "galleries/random-lake.jpg": {
+    "source": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&h=1200&q=85",
+    "provider": "Unsplash"
+  },
+  "galleries/random-ocean.jpg": {
+    "source": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&h=650&q=85",
+    "provider": "Unsplash"
+  },
+  "galleries/random-hills.jpg": {
+    "source": "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&h=1000&q=85",
+    "provider": "Unsplash"
+  },
+  "galleries/random-forest.jpg": {
+    "source": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&h=1200&q=85",
+    "provider": "Unsplash"
   }
 }

@@ -11,6 +11,7 @@ const links = [
 
 export function Navigation() {
   const pathname = usePathname();
+  const activeHref = pathname === "/random" || pathname.startsWith("/random/") ? "/random" : "/";
 
   return (
     <MotionConfig reducedMotion="user">
@@ -19,15 +20,15 @@ export function Navigation() {
           <Link
             key={href}
             href={href}
-            aria-current={pathname === href ? "page" : undefined}
+            aria-current={activeHref === href ? "page" : undefined}
             className={`relative p-2 text-lg -outline-offset-2 transition-colors ${
-              pathname === href
+              activeHref === href
                 ? "text-foreground"
                 : "text-muted hover:text-foreground"
             }`}
           >
             {label}
-            {pathname === href && (
+            {activeHref === href && (
               <motion.span
                 aria-hidden="true"
                 layoutId="navigation-underline"

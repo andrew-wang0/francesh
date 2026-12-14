@@ -15,7 +15,9 @@ Open http://localhost:3000. Run `npm run build` for a production build and `npm 
 
 ## Content
 
-Edit `src/data/portfolio.ts` for the name, introduction, LinkedIn URL, experience, and Random entries. The entries and introduction are example content. The LinkedIn button links to Frances's profile. All example entry links point to `https://example.com`.
+Edit `src/data/portfolio.ts` for the name, introduction, LinkedIn URL, experience, and Random entries. The entries and introduction are example content. The LinkedIn button links to Frances's profile.
+
+Each entry has a stable `id`. Entries with a `media` array open an internal gallery at `/experience/{id}` or `/random/{id}`; entries with an `href` open that external URL. The first entry in each section has an example gallery. Other entries link to `https://example.com`. Gallery photos use static imports for intrinsic dimensions and a responsive Tailwind columns layout. Add or remove items in an entry's `media` array to edit its gallery.
 
 Images live in `public/images`. The header uses a single static image, with no rotation or switcher. Placeholder photographs are from Unsplash; see `public/images/credits.json` for source URLs.
 
