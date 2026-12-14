@@ -1,12 +1,18 @@
 import type { StaticImageData } from "next/image";
-import studio from "../../public/images/studio.jpg";
-import architecture from "../../public/images/architecture.jpg";
 import coast from "../../public/images/coast.jpg";
 import landscape from "../../public/images/landscape.jpg";
-import studioSpace from "../../public/images/galleries/studio-space.jpg";
-import studioWorkplace from "../../public/images/galleries/studio-workplace.jpg";
-import studioDetails from "../../public/images/galleries/studio-details.jpg";
-import studioCoffee from "../../public/images/galleries/studio-coffee.jpg";
+import ketThumbnail from "../../public/images/ket-rocket/ket_thumbnail.jpg";
+import ket1622 from "../../public/images/ket-rocket/img_1622.jpg";
+import ket1626 from "../../public/images/ket-rocket/img_1626.jpg";
+import ket2425 from "../../public/images/ket-rocket/img_2425.jpg";
+import ket2690 from "../../public/images/ket-rocket/img_2690.jpg";
+import ket3107 from "../../public/images/ket-rocket/img_3107.jpg";
+import ket3109 from "../../public/images/ket-rocket/img_3109.jpg";
+import ket3116 from "../../public/images/ket-rocket/img_3116.jpg";
+import ket3892 from "../../public/images/ket-rocket/img_3892.jpg";
+import ket3893 from "../../public/images/ket-rocket/img_3893.jpg";
+import ket5075 from "../../public/images/ket-rocket/img_5075.jpg";
+import ket7628 from "../../public/images/ket-rocket/img_7628.jpg";
 import randomLake from "../../public/images/galleries/random-lake.jpg";
 import randomOcean from "../../public/images/galleries/random-ocean.jpg";
 import randomHills from "../../public/images/galleries/random-hills.jpg";
@@ -48,15 +54,21 @@ export const experience: PortfolioEntry[] = [
     description: "Exploring new ways to bring people and ideas together through thoughtful digital experiences.",
     dates: "2026 — Present",
     category: "Full-time",
-    image: "/images/studio.jpg",
-    imageAlt: "Sunlit workspace with tall windows and a shared table",
+    image: "/images/ket-rocket/ket_thumbnail.jpg",
+    imageAlt: "Rocket project equipment at an outdoor test site",
     media: [
-      { src: studio, alt: "A shared studio table beside floor-to-ceiling windows" },
-      { src: studioSpace, alt: "A studio corridor lined with glass-walled rooms" },
-      { src: architecture, alt: "Angular architecture against a pale sky" },
-      { src: studioWorkplace, alt: "A bright workspace arranged for collaboration" },
-      { src: studioDetails, alt: "A black desk lamp against a pale green wall" },
-      { src: studioCoffee, alt: "A cup of coffee during a break from work" },
+      { src: ketThumbnail, alt: "Rocket project equipment at an outdoor test site" },
+      { src: ket3893, alt: "Team members with rocket test equipment outdoors" },
+      { src: ket3892, alt: "Circular metal rocket component on a test stand" },
+      { src: ket7628, alt: "Machined metal rocket components on a workbench" },
+      { src: ket3116, alt: "A metal component mounted in a testing machine" },
+      { src: ket2425, alt: "Wired electronics laid out on a work surface" },
+      { src: ket3109, alt: "Working on a circuit with connected wires" },
+      { src: ket3107, alt: "Electronics connected to a bench power supply" },
+      { src: ket2690, alt: "A black support frame on a workbench" },
+      { src: ket1626, alt: "Close-up of a round machined metal component" },
+      { src: ket1622, alt: "A metal tubing assembly laid out on the floor" },
+      { src: ket5075, alt: "Laptop showing project information at a test site" },
     ],
   },
   {
