@@ -1,4 +1,8 @@
 {
+  "header-space.jpg": {
+    "source": "https://images-assets.nasa.gov/image/iss074e0089802/iss074e0089802~orig.jpg",
+    "provider": "NASA"
+  },
   "landscape.jpg": {
     "source": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b",
     "provider": "Unsplash"
