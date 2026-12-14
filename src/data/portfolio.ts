@@ -22,6 +22,23 @@ import nasa5 from "../../public/images/nasa-internship/5.jpg";
 import nasa6 from "../../public/images/nasa-internship/6.jpg";
 import nasa7 from "../../public/images/nasa-internship/7.jpg";
 import nasa8 from "../../public/images/nasa-internship/8.jpg";
+import uci0 from "../../public/images/uci-rocket-project/0.jpg";
+import uci1 from "../../public/images/uci-rocket-project/1.jpg";
+import uci2 from "../../public/images/uci-rocket-project/2.jpg";
+import uci3 from "../../public/images/uci-rocket-project/3.jpg";
+import uci4 from "../../public/images/uci-rocket-project/4.jpg";
+import uci5 from "../../public/images/uci-rocket-project/5.jpg";
+import uci6 from "../../public/images/uci-rocket-project/6.jpg";
+import uci7 from "../../public/images/uci-rocket-project/7.jpg";
+import uci8 from "../../public/images/uci-rocket-project/8.jpg";
+import uci9 from "../../public/images/uci-rocket-project/9.jpg";
+import uci10 from "../../public/images/uci-rocket-project/10.jpg";
+import uci11 from "../../public/images/uci-rocket-project/11.jpg";
+import uci12 from "../../public/images/uci-rocket-project/12.jpg";
+import uci13 from "../../public/images/uci-rocket-project/13.jpg";
+import uci14 from "../../public/images/uci-rocket-project/14.jpg";
+import uci15 from "../../public/images/uci-rocket-project/15.jpg";
+import uci16 from "../../public/images/uci-rocket-project/16.jpg";
 import randomLake from "../../public/images/galleries/random-lake.jpg";
 import randomOcean from "../../public/images/galleries/random-ocean.jpg";
 import randomHills from "../../public/images/galleries/random-hills.jpg";
@@ -102,14 +119,34 @@ export const experience: PortfolioEntry[] = [
     ],
   },
   {
-    id: "everyday-objects",
-    title: "Everyday Objects",
-    description: "A small exploration of the objects, spaces, and details that shape our daily routines.",
+    id: "uci-rocket-project",
+    title: "UCI Rocket Project",
+    description: "Photos and videos from UCI Rocket Project.",
     dates: "2024 — 2025",
     category: "Independent project",
-    image: "/images/objects.jpg",
-    imageAlt: "White vases with flowering branches on a wooden table",
-    href: "https://example.com",
+    image: "/images/uci-rocket-project/0.jpg",
+    imageAlt: "A rocket engine firing with a blue flame",
+    media: [
+      { src: uci0, alt: "A rocket engine firing with a blue flame" },
+      { src: uci1, alt: "Rocket equipment at an outdoor test site at night" },
+      { src: uci2, alt: "Team members working around a rocket at night" },
+      { src: uci3, alt: "A rocket and team members at an outdoor test site" },
+      { src: uci4, alt: "A rocket component on a test stand" },
+      { src: uci5, alt: "UCI Rocket Project team posing for a group photo" },
+      { src: uci6, alt: "Rocket hardware on a test stand at night" },
+      { src: uci7, alt: "Team members working near a rocket releasing vapor" },
+      { src: uci8, alt: "Team members and rocket equipment in a hangar filled with vapor" },
+      { src: uci9, alt: "Two team members inspecting rocket equipment at night" },
+      { src: uci10, alt: "A person working with electronics at night" },
+      { src: uci11, alt: "Team members around rocket equipment at a nighttime test site" },
+      { src: uci12, alt: "Team members at an outdoor event" },
+      { src: uci13, alt: "Rocket test with flames at an outdoor site" },
+      { src: uci14, alt: "Rocket equipment at an outdoor test site" },
+      { src: uci15, alt: "Team members sitting together outdoors" },
+      { src: uci16, alt: "A rocket on a launch stand outdoors" },
+      { src: "/images/uci-rocket-project/17.mp4", alt: "UCI Rocket Project video" },
+      { src: "/images/uci-rocket-project/18.mp4", alt: "UCI Rocket Project test video" },
+    ],
   },
 ];
 
