@@ -79,7 +79,7 @@ export const experience: PortfolioEntry[] = [
     title: "Ket Rocket Project",
     description: "Exploring new ways to bring people and ideas together through thoughtful digital experiences.",
     dates: "2026 — Present",
-    category: "Full-time",
+    category: "Individual project",
     image: "/images/ket-rocket/thumbnail.png",
     imageAlt: "Rocket project equipment at an outdoor test site",
     media: [
@@ -124,7 +124,7 @@ export const experience: PortfolioEntry[] = [
     title: "UCI Rocket Project",
     description: "Photos and videos from UCI Rocket Project.",
     dates: "2024 — 2025",
-    category: "Independent project",
+    category: "Collegiate project",
     image: "/images/uci-rocket-project/0.jpg",
     imageAlt: "A rocket engine firing with a blue flame",
     media: [
