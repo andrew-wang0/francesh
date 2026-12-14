@@ -5,7 +5,7 @@
 - Keep the implementation simple and maintainable. Store portfolio content in `src/data/portfolio.ts`.
 - Preserve the reference portfolio's spacing, typography, responsive layout, and colors. Simplify class implementation only when it preserves the styling. Placeholder entry links use `https://example.com`.
 - Keep the header image static, with no image switcher. Navigation includes Experience and Random only; LinkedIn is the only header social link.
-- Use Node.js 24 LTS for compatibility with Vercel.
+- Use Node.js 26 LTS for compatibility with Vercel.
 - Run the production build and TypeScript check before pushing changes.
 
 <!-- BEGIN:nextjs-agent-rules -->

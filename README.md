@@ -4,7 +4,7 @@ A simple portfolio built with Next.js App Router, TypeScript, and Tailwind CSS 4
 
 ## Development
 
-Use Node.js 24 LTS (`nvm use`), then run:
+Use Node.js 26 LTS (`nvm use`), then run:
 
 ```sh
 npm ci
@@ -23,7 +23,7 @@ The favicon is the Apple rocket emoji, stored in `src/app/icon.png` and register
 
 ## Deployment
 
-Import this GitHub repository into Vercel, select the Next.js preset, and use the repository root. `package.json` sets Node.js to `24.x`. No environment variables or custom Vercel configuration are required.
+Import this GitHub repository into Vercel, select the Next.js preset, and use the repository root. `package.json` sets Node.js to `26.x`. No environment variables or custom Vercel configuration are required.
 
 ## Repository workflow
 
