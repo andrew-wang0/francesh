@@ -108,7 +108,7 @@ export const experience: PortfolioEntry[] = [
   },
   {
     id: "nasa-internship",
-    title: "NASA Internship",
+    title: "NASA",
     description: "Created Python programs and aided test campaigns for NASA rotorcrafts.",
     metrics: ["87% reduction in post processing time", "33% reduction in test personnel", "11% reduction in rotor test operations"],
     dates: "2026",
