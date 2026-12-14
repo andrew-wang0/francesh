@@ -80,7 +80,7 @@ export const profile = {
 export const experience: PortfolioEntry[] = [
   {
     id: "ket-rocket-project",
-    title: "Ket Rocket Project",
+    title: '"Ket" Rocket Project',
     description: "Exploring new ways to bring people and ideas together through thoughtful digital experiences.",
     dates: "2026 — Present",
     category: "Individual Project",
