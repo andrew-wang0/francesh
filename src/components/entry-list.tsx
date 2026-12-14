@@ -1,9 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
+import { FirstVisitThumbnails } from "@/components/first-visit-thumbnails";
 import { getEntryHref, type PortfolioEntry, type PortfolioSection } from "@/data/portfolio";
 
 export function EntryList({ entries, section }: { entries: PortfolioEntry[]; section: PortfolioSection }) {
   return (
+    <FirstVisitThumbnails key={section} section={section}>
     <ul className="space-y-8">
       {entries.map((entry) => {
         const href = getEntryHref(entry, section);
@@ -28,6 +30,7 @@ export function EntryList({ entries, section }: { entries: PortfolioEntry[]; sec
               <p className="text-base leading-tight text-pretty text-muted-foreground">{entry.description}</p>
             </div>
             <Link
+              data-thumbnail
               href={href}
               target={external ? "_blank" : undefined}
               rel={external ? "noopener noreferrer" : undefined}
@@ -46,5 +49,6 @@ export function EntryList({ entries, section }: { entries: PortfolioEntry[]; sec
         );
       })}
     </ul>
+    </FirstVisitThumbnails>
   );
 }
