@@ -13,6 +13,15 @@ import ket3892 from "../../public/images/ket-rocket/2.jpg";
 import ket3893 from "../../public/images/ket-rocket/1.jpg";
 import ket5075 from "../../public/images/ket-rocket/11.jpg";
 import ket7628 from "../../public/images/ket-rocket/3.jpg";
+import nasa0 from "../../public/images/nasa-internship/0.jpg";
+import nasa1 from "../../public/images/nasa-internship/1.jpg";
+import nasa2 from "../../public/images/nasa-internship/2.jpg";
+import nasa3 from "../../public/images/nasa-internship/3.jpg";
+import nasa4 from "../../public/images/nasa-internship/4.jpg";
+import nasa5 from "../../public/images/nasa-internship/5.jpg";
+import nasa6 from "../../public/images/nasa-internship/6.jpg";
+import nasa7 from "../../public/images/nasa-internship/7.jpg";
+import nasa8 from "../../public/images/nasa-internship/8.jpg";
 import randomLake from "../../public/images/galleries/random-lake.jpg";
 import randomOcean from "../../public/images/galleries/random-ocean.jpg";
 import randomHills from "../../public/images/galleries/random-hills.jpg";
@@ -73,14 +82,24 @@ export const experience: PortfolioEntry[] = [
     ],
   },
   {
-    id: "fieldwork-collective",
-    title: "Fieldwork Collective",
-    description: "Turning research and early concepts into useful, approachable products.",
+    id: "nasa-internship",
+    title: "NASA Internship",
+    description: "Photos from my NASA internship.",
     dates: "2025 — 2026",
     category: "Internship",
-    image: "/images/architecture.jpg",
-    imageAlt: "Geometric details of contemporary architecture",
-    href: "https://example.com",
+    image: "/images/nasa-internship/thumbnail.png",
+    imageAlt: "NASA logo",
+    media: [
+      { src: nasa0, alt: "A group of people gathered around a table" },
+      { src: nasa1, alt: "A large domed building under a blue sky" },
+      { src: nasa2, alt: "An outdoor engineering test apparatus" },
+      { src: nasa3, alt: "Electronics mounted on a wheeled test platform" },
+      { src: nasa4, alt: "A large research facility viewed from the road" },
+      { src: nasa5, alt: "An outdoor robotic structure" },
+      { src: nasa6, alt: "A small rover at an outdoor test site" },
+      { src: nasa7, alt: "A model illuminated in a blue-lit test apparatus" },
+      { src: nasa8, alt: "A model and green lines illuminated in a blue-lit test apparatus" },
+    ],
   },
   {
     id: "everyday-objects",
