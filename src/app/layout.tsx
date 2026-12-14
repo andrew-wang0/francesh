@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import { Navigation } from "@/components/navigation";
 import { SiteHeader } from "@/components/site-header";
-import { profile } from "@/data/portfolio";
+import { profile, sections } from "@/data/portfolio";
 import "./globals.css";
 
 const geist = Geist({
@@ -25,7 +25,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <SiteHeader />
         <main id="main-content" className="relative mx-auto max-w-6xl space-y-8 px-6 py-4">
           <p className="text-lg text-pretty">{profile.introduction}</p>
-          <Navigation />
+          <Navigation items={sections.map(({ id, label, href }) => ({ id, label, href }))} />
           {children}
           <hr className="mt-8 border-muted/50" />
           <footer className="mx-auto flex max-w-6xl justify-end px-6 py-2 text-muted-foreground/75">

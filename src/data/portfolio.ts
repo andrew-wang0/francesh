@@ -12,8 +12,6 @@ import randomOcean from "../../public/images/galleries/random-ocean.jpg";
 import randomHills from "../../public/images/galleries/random-hills.jpg";
 import randomForest from "../../public/images/galleries/random-forest.jpg";
 
-export type PortfolioSection = "experience" | "random";
-
 export type PortfolioMedia = {
   src: StaticImageData;
   alt: string;
@@ -112,3 +110,12 @@ export const random: PortfolioEntry[] = [
     href: "https://example.com",
   },
 ];
+
+// Adding a section here creates its navigation tab and listing route.
+// Entries with media create gallery routes at /{section.id}/{entry.id}.
+export const sections = [
+  { id: "experience", label: "Experience", href: "/", entries: experience },
+  { id: "random", label: "Random", href: "/random", entries: random },
+] as const;
+
+export type PortfolioSection = (typeof sections)[number]["id"];

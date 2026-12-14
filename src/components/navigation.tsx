@@ -4,19 +4,18 @@ import { motion, MotionConfig } from "motion/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-const links = [
-  { label: "Experience", href: "/" },
-  { label: "Random", href: "/random" },
-];
+type NavigationItem = { id: string; label: string; href: string };
 
-export function Navigation() {
+export function Navigation({ items }: { items: NavigationItem[] }) {
   const pathname = usePathname();
-  const activeHref = pathname === "/random" || pathname.startsWith("/random/") ? "/random" : "/";
+  const activeHref = items.find(
+    (item) => pathname === item.href || pathname.startsWith(`/${item.id}/`),
+  )?.href;
 
   return (
     <MotionConfig reducedMotion="user">
       <nav aria-label="Main navigation" className="flex gap-4 border-b border-muted">
-        {links.map(({ label, href }) => (
+        {items.map(({ label, href }) => (
           <Link
             key={href}
             href={href}

@@ -1,13 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { PortfolioEntry, PortfolioSection } from "@/data/portfolio";
+import type { PortfolioEntry, sections } from "@/data/portfolio";
 
-export function EntryDetail({ entry, section }: { entry: PortfolioEntry; section: PortfolioSection }) {
+export function EntryDetail({ entry, section }: { entry: PortfolioEntry; section: (typeof sections)[number] }) {
   return (
     <article className="space-y-8">
       <div className="space-y-4">
-        <Link href={section === "experience" ? "/" : "/random"} className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline">
-          Back to {section === "experience" ? "Experience" : "Random"}
+        <Link href={section.href} className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline">
+          Back to {section.label}
         </Link>
         <div>
           <p className="text-sm text-muted-foreground">
