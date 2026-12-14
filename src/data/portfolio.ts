@@ -129,7 +129,7 @@ export const experience: PortfolioEntry[] = [
   {
     id: "uci-rocket-project",
     title: "UCI Rocket Project",
-    description: "Design test systems for UCI's Rocket Project",
+    description: "Design test systems for UCI's Rocket Project.",
     dates: "2024 — 2025",
     category: "Collegiate Project",
     image: "/images/uci-rocket-project/0.jpg",
