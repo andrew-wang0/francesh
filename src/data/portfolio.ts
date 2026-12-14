@@ -103,7 +103,7 @@ export const experience: PortfolioEntry[] = [
     id: "nasa-internship",
     title: "NASA Internship",
     description: "Photos from my NASA internship.",
-    dates: "2025 — 2026",
+    dates: "2026",
     category: "Internship",
     image: "/images/nasa-internship/thumbnail.png",
     imageAlt: "NASA logo",
