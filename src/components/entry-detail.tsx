@@ -1,13 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
-import { TbArrowLeft } from "react-icons/tb";
+import { PiArrowLeft } from "react-icons/pi";
 import type { PortfolioEntry, sections } from "@/data/portfolio";
 
 export function EntryDetail({ entry, section }: { entry: PortfolioEntry; section: (typeof sections)[number] }) {
   return (
     <article className="space-y-8">
       <Link href={section.href} className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground">
-        <TbArrowLeft aria-hidden="true" />
+        <PiArrowLeft aria-hidden="true" />
         Return to {section.label}
       </Link>
       <div aria-label={`${entry.title} media gallery`} className="columns-1 gap-6 sm:columns-2 lg:columns-3">

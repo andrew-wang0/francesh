@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { TbBrandLinkedin, TbFileText } from "react-icons/tb";
+import { PiFileText, PiLinkedinLogo } from "react-icons/pi";
 import { profile } from "@/data/portfolio";
 
 export function SiteHeader() {
@@ -16,10 +16,10 @@ export function SiteHeader() {
       <div className="pointer-events-none absolute inset-0 -z-10 bg-linear-to-b from-transparent from-25% to-background" />
       <div className="absolute top-6 right-6 flex items-center gap-5 text-foreground [&_a]:rounded-sm [&_a]:outline-offset-2 [&_a]:transition-colors [&_a]:duration-200 [&_a:hover]:text-muted-foreground [&_a:focus-visible]:text-muted-foreground">
         <a href="/resume" target="_blank" rel="noopener noreferrer" aria-label="Resume (opens in a new tab)">
-          <TbFileText aria-hidden="true" className="size-7 sm:size-9" />
+          <PiFileText aria-hidden="true" className="size-7 sm:size-9" />
         </a>
         <a href={profile.linkedinUrl} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">
-          <TbBrandLinkedin aria-hidden="true" className="size-7 sm:size-9" />
+          <PiLinkedinLogo aria-hidden="true" className="size-7 sm:size-9" />
         </a>
       </div>
       <div className="absolute inset-x-0 bottom-0.5 mx-auto max-w-6xl px-6">
