@@ -30,7 +30,6 @@ export type PortfolioEntry = {
   category?: string;
   image: string;
   imageAlt: string;
-  galleryDirection?: "ltr" | "rtl";
 } & (
   | { href: string; media?: never }
   | { href?: never; media: PortfolioMedia[] }
@@ -55,7 +54,6 @@ export const experience: PortfolioEntry[] = [
     dates: "2026 — Present",
     category: "Full-time",
     image: "/images/ket-rocket/thumbnail.png",
-    galleryDirection: "rtl",
     imageAlt: "Rocket project equipment at an outdoor test site",
     media: [
       { src: ketThumbnail, alt: "Rocket project equipment at an outdoor test site" },
