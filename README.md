@@ -1,0 +1,30 @@
+# Frances Hsueh
+
+A simple portfolio built with Next.js App Router, TypeScript, and Tailwind CSS 4.
+
+## Development
+
+Use Node.js 24 LTS (`nvm use`), then run:
+
+```sh
+npm ci
+npm run dev
+```
+
+Open http://localhost:3000. Run `npm run build` for a production build and `npm start` to serve it. Run `npm run typecheck` to check TypeScript.
+
+## Content
+
+Edit `src/data/portfolio.ts` for the name, introduction, LinkedIn URL, experience, and Random entries. The entries and introduction are example content; the LinkedIn button currently points to the LinkedIn homepage until Frances's profile URL is provided. All example entry links point to `https://example.co`.
+
+Images live in `public/images`. The header uses a single static image, with no rotation or switcher. Placeholder photographs are from Unsplash; see `public/images/credits.json` for source URLs.
+
+## Deployment
+
+Import this GitHub repository into Vercel, select the Next.js preset, and use the repository root. `package.json` sets Node.js to `24.x`. No environment variables or custom Vercel configuration are required.
+
+## Repository workflow
+
+Commit and push changes directly to `main`. Do not create pull requests.
+
+Design inspiration: [Andrew Wang's portfolio](https://github.com/andrew-wang0/portfolio).

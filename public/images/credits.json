@@ -1,0 +1,26 @@
+{
+  "landscape.jpg": {
+    "source": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b",
+    "provider": "Unsplash"
+  },
+  "studio.jpg": {
+    "source": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+    "provider": "Unsplash"
+  },
+  "architecture.jpg": {
+    "source": "https://images.unsplash.com/photo-1487958449943-2429e8be8625",
+    "provider": "Unsplash"
+  },
+  "objects.jpg": {
+    "source": "https://images.unsplash.com/photo-1490312278390-ab64016e0aa9",
+    "provider": "Unsplash"
+  },
+  "coast.jpg": {
+    "source": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda",
+    "provider": "Unsplash"
+  },
+  "coffee.jpg": {
+    "source": "https://images.unsplash.com/photo-1442512595331-e89e73853f31",
+    "provider": "Unsplash"
+  }
+}
