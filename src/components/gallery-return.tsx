@@ -25,12 +25,15 @@ export function GalleryReturn({ href, label }: { href: string; label: string }) 
         <PiArrowLeft aria-hidden="true" />
         Return to {label}
       </Link>
-      {showBubble && (
-        <Link href={href} className="fixed top-4 left-1/2 z-50 inline-flex -translate-x-1/2 items-center gap-2 rounded-full border border-muted bg-background px-4 py-2 text-sm text-foreground shadow-lg transition-colors hover:text-muted-foreground">
-          <PiArrowLeft aria-hidden="true" />
-          Return to {label}
-        </Link>
-      )}
+      <Link
+        href={href}
+        aria-hidden={!showBubble}
+        tabIndex={showBubble ? undefined : -1}
+        className={`fixed top-4 left-1/2 z-50 inline-flex -translate-x-1/2 items-center gap-2 rounded-full border border-muted bg-background px-4 py-2 text-sm text-foreground shadow-lg transition-[opacity,color] duration-200 motion-reduce:transition-none hover:text-muted-foreground ${showBubble ? "opacity-100" : "pointer-events-none opacity-0"}`}
+      >
+        <PiArrowLeft aria-hidden="true" />
+        Return to {label}
+      </Link>
     </>
   );
 }
