@@ -11,8 +11,7 @@ export type PortfolioEntry = {
 export const profile = {
   name: "Frances Hsueh",
   introduction: "Curious about people, thoughtful design, and making everyday things a little better.",
-  // Replace with Frances's profile URL when available.
-  linkedinUrl: "https://www.linkedin.com/",
+  linkedinUrl: "https://www.linkedin.com/in/frances-hsueh-060666210/",
 };
 
 // All entries are placeholders. Replace these with Frances's experience and interests.
