@@ -1,8 +1,14 @@
 import type { Metadata } from "next";
+import { Geist } from "next/font/google";
 import { Navigation } from "@/components/navigation";
 import { SiteHeader } from "@/components/site-header";
 import { profile } from "@/data/portfolio";
 import "./globals.css";
+
+const geist = Geist({
+  subsets: ["latin"],
+  variable: "--font-geist",
+});
 
 export const metadata: Metadata = {
   title: { default: "Frances Hsueh", template: "%s | Frances Hsueh" },
@@ -11,7 +17,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={geist.variable}>
       <body className="font-sans antialiased">
         <a href="#main-content" className="sr-only z-50 rounded bg-background px-4 py-2 focus:not-sr-only focus:absolute focus:top-4 focus:left-4">
           Skip to content
