@@ -10,6 +10,7 @@ export function EntryDetail({ entry, section }: { entry: PortfolioEntry; section
         <PiArrowLeft aria-hidden="true" />
         Return to {section.label}
       </Link>
+      <h2 className="text-2xl font-semibold">{entry.title}</h2>
       <div aria-label={`${entry.title} media gallery`} className="columns-1 gap-6 sm:columns-2 lg:columns-3">
         {entry.media?.map((media) => (
           <figure key={typeof media.src === "string" ? media.src : media.src.src} className="mb-6 break-inside-avoid-column">
