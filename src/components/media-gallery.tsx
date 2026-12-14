@@ -45,8 +45,8 @@ export function MediaGallery({ title, media }: { title: string; media: Portfolio
 
           return (
             <figure key={typeof item.src === "string" ? item.src : item.src.src} className="mb-6 break-inside-avoid-column">
-              {typeof item.src === "string" ? (
-                <video src={item.src} aria-label={item.alt} autoPlay loop muted playsInline controls preload="metadata" className="h-auto w-full rounded-xs" />
+              {"width" in item ? (
+                <video src={item.src} aria-label={item.alt} width={item.width} height={item.height} style={{ aspectRatio: `${item.width} / ${item.height}` }} autoPlay loop muted playsInline controls preload="metadata" className="h-auto w-full rounded-xs" />
               ) : canExpand ? (
                 <button type="button" onClick={() => setSelected(index)} aria-label={`Enlarge image: ${item.alt}`} className="block w-full cursor-zoom-in rounded-xs">
                   {image}

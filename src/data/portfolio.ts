@@ -50,7 +50,7 @@ import launcher1 from "../../public/images/fruit-launcher/1.jpg";
 
 export type PortfolioMedia =
   | { src: StaticImageData; alt: string }
-  | { src: string; alt: string };
+  | { src: string; alt: string; width: number; height: number };
 
 export type PortfolioEntry = {
   id: string;
@@ -88,21 +88,21 @@ export const experience: PortfolioEntry[] = [
     image: "/images/ket-rocket/thumbnail.png",
     imageAlt: "Rocket project equipment at an outdoor test site",
     media: [
-      { src: "/images/ket-rocket/12.mp4", alt: "Ket Rocket Project video" },
+      { src: "/images/ket-rocket/12.mp4", alt: "Ket Rocket Project video", width: 9, height: 16 },
       { src: ket3893, alt: "Team members with rocket test equipment outdoors" },
       { src: ket3892, alt: "Circular metal rocket component on a test stand" },
-      { src: "/images/ket-rocket/14.mp4", alt: "Ket Rocket Project video" },
+      { src: "/images/ket-rocket/14.mp4", alt: "Ket Rocket Project video", width: 9, height: 16 },
       { src: ket7628, alt: "Machined metal rocket components on a workbench" },
       { src: ket3116, alt: "A metal component mounted in a testing machine" },
-      { src: "/images/ket-rocket/13.mp4", alt: "Ket Rocket Project servo video" },
+      { src: "/images/ket-rocket/13.mp4", alt: "Ket Rocket Project servo video", width: 9, height: 16 },
       { src: ket3109, alt: "Working on a circuit with connected wires" },
       { src: ket3107, alt: "Electronics connected to a bench power supply" },
-      { src: "/images/ket-rocket/15.mp4", alt: "Ket Rocket Project video" },
+      { src: "/images/ket-rocket/15.mp4", alt: "Ket Rocket Project video", width: 9, height: 16 },
       { src: ket2690, alt: "A black support frame on a workbench" },
       { src: ket1626, alt: "Close-up of a round machined metal component" },
       { src: ket1622, alt: "A metal tubing assembly laid out on the floor" },
       { src: ket5075, alt: "Laptop showing project information at a test site" },
-      { src: "/images/ket-rocket/16.mp4", alt: "Ket Rocket Project video" },
+      { src: "/images/ket-rocket/16.mp4", alt: "Ket Rocket Project video", width: 9, height: 16 },
       { src: ket2425, alt: "Wired electronics laid out on a work surface" },
     ],
   },
@@ -136,11 +136,11 @@ export const experience: PortfolioEntry[] = [
     imageAlt: "A rocket engine firing with a blue flame",
     media: [
       { src: uci0, alt: "A rocket engine firing with a blue flame" },
-      { src: "/images/uci-rocket-project/17.mp4", alt: "UCI Rocket Project video" },
+      { src: "/images/uci-rocket-project/17.mp4", alt: "UCI Rocket Project video", width: 9, height: 16 },
       { src: uci2, alt: "Team members working around a rocket at night" },
       { src: uci3, alt: "A rocket and team members at an outdoor test site" },
       { src: uci4, alt: "A rocket component on a test stand" },
-      { src: "/images/uci-rocket-project/18.mp4", alt: "UCI Rocket Project test video" },
+      { src: "/images/uci-rocket-project/18.mp4", alt: "UCI Rocket Project test video", width: 9, height: 16 },
       { src: uci6, alt: "Rocket hardware on a test stand at night" },
       { src: uci7, alt: "Team members working near a rocket releasing vapor" },
       { src: uci8, alt: "Team members and rocket equipment in a hangar filled with vapor" },
