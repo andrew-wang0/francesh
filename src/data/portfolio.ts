@@ -56,6 +56,7 @@ export type PortfolioEntry = {
   id: string;
   title: string;
   description: string;
+  metrics?: string[];
   descriptionNote?: string;
   dates: string;
   category?: string;
@@ -82,6 +83,7 @@ export const experience: PortfolioEntry[] = [
     id: "ket-rocket-project",
     title: '"Ket" Rocket Project',
     description: "Built a liquid ethanol gaseous oxygen rocket engine!",
+    metrics: ["89 N thrust", ".01 psi/min leak rate", "5 static fires", "18 cold flows"],
     descriptionNote: "In honor of Charles (Ket)tering.",
     dates: "2024 — Present",
     category: "Individual Project",
@@ -110,6 +112,7 @@ export const experience: PortfolioEntry[] = [
     id: "nasa-internship",
     title: "NASA Internship",
     description: "Created Python programs and aided test campaigns for NASA rotorcrafts.",
+    metrics: ["87% reduction in post processing time", "33% reduction in test personnel", "11% reduction in rotor test operations"],
     dates: "2026",
     category: "Internship",
     image: "/images/nasa-internship/thumbnail.svg",
@@ -130,6 +133,7 @@ export const experience: PortfolioEntry[] = [
     id: "uci-rocket-project",
     title: "UCI Rocket Project",
     description: "Design test systems for UCI's Rocket Project.",
+    metrics: ["4% flight mass reduction", "43% test time reduction", "2800 °C ignition temperature", "100% ignition success"],
     dates: "2024 — 2025",
     category: "Collegiate Project",
     image: "/images/uci-rocket-project/0.jpg",
@@ -160,6 +164,7 @@ export const experience: PortfolioEntry[] = [
     id: "uci-solar-car",
     title: "UCI Solar Car",
     description: "Ran stress and impact tests on the chassis to pass ASC regulations.",
+    metrics: ["100% Ascii regulations passed", "1.5% Weight reduction"],
     dates: "2024",
     category: "Collegiate Project",
     image: "/images/uci-solar-car/thumbnail.png",
