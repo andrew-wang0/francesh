@@ -1,13 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
-import { FirstVisitThumbnails } from "@/components/first-visit-thumbnails";
+import { PiCursorClick } from "react-icons/pi";
+import { EntryClickHint } from "@/components/entry-click-hint";
 import { getEntryHref, type PortfolioEntry, type PortfolioSection } from "@/data/portfolio";
 
 export function EntryList({ entries, section }: { entries: PortfolioEntry[]; section: PortfolioSection }) {
   return (
-    <FirstVisitThumbnails key={section} section={section}>
+    <EntryClickHint key={section}>
     <ul className="space-y-8">
-      {entries.map((entry) => {
+      {entries.map((entry, index) => {
         const href = getEntryHref(entry, section);
         const external = Boolean(entry.href);
 
@@ -23,14 +24,14 @@ export function EntryList({ entries, section }: { entries: PortfolioEntry[]; sec
                 {entry.category && <p className="text-muted-foreground/75">{entry.category}</p>}
               </div>
               <h2 className="text-lg font-normal">
-                <Link href={href} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined} className="relative inline-block underline-offset-2 after:absolute after:bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-current after:transition-transform after:duration-150 hover:after:scale-x-100 motion-reduce:after:transition-none">
+                <Link data-entry-link href={href} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined} className="relative inline-block underline-offset-2 after:absolute after:bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-current after:transition-transform after:duration-150 hover:after:scale-x-100 motion-reduce:after:transition-none">
                   {entry.title}
                 </Link>
               </h2>
               <p className="text-base leading-tight text-pretty text-muted-foreground">{entry.description}</p>
             </div>
             <Link
-              data-thumbnail
+              data-entry-link
               href={href}
               target={external ? "_blank" : undefined}
               rel={external ? "noopener noreferrer" : undefined}
@@ -44,11 +45,17 @@ export function EntryList({ entries, section }: { entries: PortfolioEntry[]; sec
                 sizes="(min-width: 1024px) 350px, (min-width: 640px) 50vw, 100vw"
                 className="object-cover object-center transition-[filter] duration-200 ease-in-out group-hover:brightness-75 motion-reduce:transition-none"
               />
+              {section === "experience" && index === 0 && (
+                <span data-click-hint aria-hidden="true" className="pointer-events-none absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-full bg-black/80 px-3 py-1.5 text-sm font-medium text-white shadow-lg motion-safe:animate-pulse">
+                  <PiCursorClick className="size-4" />
+                  Click me
+                </span>
+              )}
             </Link>
           </li>
         );
       })}
     </ul>
-    </FirstVisitThumbnails>
+    </EntryClickHint>
   );
 }
