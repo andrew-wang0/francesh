@@ -68,7 +68,7 @@ export function getEntryHref(entry: PortfolioEntry, section: PortfolioSection) {
 
 export const profile = {
   name: "Frances Hsueh",
-  introduction: "Curious about people, thoughtful design, and making everyday things a little better.",
+  introduction: "Mechanical engineer on a quest to do great work.",
   linkedinUrl: "https://www.linkedin.com/in/frances-hsueh-060666210/",
 };
 
