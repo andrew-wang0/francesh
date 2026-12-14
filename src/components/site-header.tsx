@@ -14,7 +14,7 @@ export function SiteHeader() {
         className="-z-20 object-cover object-[50%_55%]"
       />
       <div className="pointer-events-none absolute inset-0 -z-10 bg-linear-to-b from-transparent from-25% to-background" />
-      <div className="absolute top-3 right-3 flex items-center gap-3 text-foreground [&_a]:rounded-sm [&_a]:outline-offset-2 [&_a]:transition-colors [&_a]:duration-200 [&_a:hover]:text-muted-foreground [&_a:focus-visible]:text-muted-foreground">
+      <div className="absolute top-6 right-6 flex items-center gap-5 text-foreground [&_a]:rounded-sm [&_a]:outline-offset-2 [&_a]:transition-colors [&_a]:duration-200 [&_a:hover]:text-muted-foreground [&_a:focus-visible]:text-muted-foreground">
         <a href="/resume" target="_blank" rel="noopener noreferrer" aria-label="Resume (opens in a new tab)">
           <TbFileText aria-hidden="true" className="size-7 sm:size-9" />
         </a>
