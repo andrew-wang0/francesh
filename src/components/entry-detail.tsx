@@ -1,22 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
+import { FaArrowLeft } from "react-icons/fa";
 import type { PortfolioEntry, sections } from "@/data/portfolio";
 
 export function EntryDetail({ entry, section }: { entry: PortfolioEntry; section: (typeof sections)[number] }) {
   return (
     <article className="space-y-8">
-      <div className="space-y-4">
-        <Link href={section.href} className="text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline">
-          Back to {section.label}
-        </Link>
-        <div>
-          <p className="text-sm text-muted-foreground">
-            {entry.dates}{entry.category && ` · ${entry.category}`}
-          </p>
-          <h2 className="mt-1 text-2xl font-normal">{entry.title}</h2>
-          <p className="mt-2 max-w-2xl text-base text-pretty text-muted-foreground">{entry.description}</p>
-        </div>
-      </div>
+      <Link href={section.href} className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground">
+        <FaArrowLeft aria-hidden="true" />
+        Return to {section.label}
+      </Link>
       <div aria-label={`${entry.title} media gallery`} className="columns-1 gap-6 sm:columns-2 lg:columns-3">
         {entry.media?.map((media) => (
           <figure key={media.src.src} className="mb-6 break-inside-avoid-column">

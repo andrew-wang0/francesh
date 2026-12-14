@@ -6,7 +6,7 @@
 - Preserve the reference portfolio's spacing, typography, responsive layout, and colors. Simplify class implementation only when it preserves the styling. Placeholder entry links use `https://example.com`.
 - Keep the header image static, with no image switcher. Navigation includes Experience and Random only; LinkedIn is the only header social link.
 - Use Node.js 26 LTS for compatibility with Vercel.
-- Prioritize implementation. Do not run a production build for every small change; use targeted checks appropriate to the change, and reserve full builds for deployment or build-related concerns.
+- Prioritize implementation and quick turnaround. Skip long commands for routine changes; use short targeted checks, and run a production build only when necessary or when there is a concrete build concern.
 - Define section paths, labels, and entries in `src/data/portfolio.ts`. The shared catch-all route renders configured lists and galleries; do not add per-entry route files.
 
 <!-- BEGIN:nextjs-agent-rules -->
