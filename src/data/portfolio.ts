@@ -83,7 +83,7 @@ export const experience: PortfolioEntry[] = [
     title: '"Ket" Rocket Project',
     description: "Built a liquid ethanol gaseous oxygen rocket engine!",
     descriptionNote: "In honor of Charles (Ket)tering.",
-    dates: "2026 — Present",
+    dates: "2024 — Present",
     category: "Individual Project",
     image: "/images/ket-rocket/thumbnail.png",
     imageAlt: "Rocket project equipment at an outdoor test site",
