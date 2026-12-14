@@ -7,7 +7,7 @@ export function EntryDetail({ entry, section }: { entry: PortfolioEntry; section
     <article className="space-y-8">
       <div className="space-y-3">
         <GalleryReturn href={section.href} label={section.label} />
-        <h2 className="text-2xl font-semibold">{entry.title}</h2>
+        <h2 className="text-3xl font-semibold">{entry.title}</h2>
       </div>
       <div aria-label={`${entry.title} media gallery`} className="columns-1 gap-6 sm:columns-2 lg:columns-3">
         {entry.media?.map((media) => (
