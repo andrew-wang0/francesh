@@ -46,7 +46,7 @@ export function EntryList({ entries, section }: { entries: PortfolioEntry[]; sec
                 className="object-cover object-center transition-[filter] duration-200 ease-in-out group-hover:brightness-75 motion-reduce:transition-none"
               />
               {section === "experience" && index === 0 && (
-                <span data-click-hint aria-hidden="true" className="pointer-events-none absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-full bg-black/80 px-3 py-1.5 text-sm font-medium text-white shadow-lg motion-safe:animate-pulse">
+                <span data-click-hint aria-hidden="true" className="pointer-events-none absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-xs bg-black/80 px-3 py-1.5 text-sm font-medium text-white shadow-lg motion-safe:animate-pulse">
                   <PiCursorClick className="size-4" />
                   Click me
                 </span>
