@@ -24,7 +24,7 @@ export const experience: PortfolioEntry[] = [
     category: "Full-time",
     image: "/images/studio.jpg",
     imageAlt: "Sunlit workspace with tall windows and a shared table",
-    href: "https://example.co",
+    href: "https://example.com",
   },
   {
     title: "Fieldwork Collective",
@@ -33,7 +33,7 @@ export const experience: PortfolioEntry[] = [
     category: "Internship",
     image: "/images/architecture.jpg",
     imageAlt: "Geometric details of contemporary architecture",
-    href: "https://example.co",
+    href: "https://example.com",
   },
   {
     title: "Everyday Objects",
@@ -42,7 +42,7 @@ export const experience: PortfolioEntry[] = [
     category: "Independent project",
     image: "/images/objects.jpg",
     imageAlt: "White vases with flowering branches on a wooden table",
-    href: "https://example.co",
+    href: "https://example.com",
   },
 ];
 
@@ -54,7 +54,7 @@ export const random: PortfolioEntry[] = [
     category: "Photography",
     image: "/images/coast.jpg",
     imageAlt: "Ocean waves rolling onto a sandy beach at sunset",
-    href: "https://example.co",
+    href: "https://example.com",
   },
   {
     title: "Notes from the Weekend",
@@ -63,6 +63,6 @@ export const random: PortfolioEntry[] = [
     category: "Personal collection",
     image: "/images/coffee.jpg",
     imageAlt: "Coffee brewing equipment on a cafe counter",
-    href: "https://example.co",
+    href: "https://example.com",
   },
 ];

@@ -14,13 +14,13 @@ export function Navigation() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <nav aria-label="Main navigation" className="mb-10 flex gap-7 border-b border-white/15">
+      <nav aria-label="Main navigation" className="flex gap-4 border-b border-muted">
         {links.map(({ label, href }) => (
           <Link
             key={href}
             href={href}
             aria-current={pathname === href ? "page" : undefined}
-            className={`relative pb-3 text-base transition-colors ${
+            className={`relative p-2 text-lg -outline-offset-2 transition-colors ${
               pathname === href
                 ? "text-foreground"
                 : "text-muted hover:text-foreground"

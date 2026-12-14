@@ -15,7 +15,7 @@ Open http://localhost:3000. Run `npm run build` for a production build and `npm 
 
 ## Content
 
-Edit `src/data/portfolio.ts` for the name, introduction, LinkedIn URL, experience, and Random entries. The entries and introduction are example content; the LinkedIn button currently points to the LinkedIn homepage until Frances's profile URL is provided. All example entry links point to `https://example.co`.
+Edit `src/data/portfolio.ts` for the name, introduction, LinkedIn URL, experience, and Random entries. The entries and introduction are example content; the LinkedIn button currently points to the LinkedIn homepage until Frances's profile URL is provided. All example entry links point to `https://example.com`.
 
 Images live in `public/images`. The header uses a single static image, with no rotation or switcher. Placeholder photographs are from Unsplash; see `public/images/credits.json` for source URLs.
 
