@@ -6,30 +6,17 @@ import { PiX } from "react-icons/pi";
 import type { PortfolioMedia } from "@/data/portfolio";
 
 const galleryQuery = "(min-width: 40rem)";
-const largeGalleryQuery = "(min-width: 64rem)";
 
 function subscribeToGalleryWidth(callback: () => void) {
   const query = window.matchMedia(galleryQuery);
   query.addEventListener("change", callback);
-  const largeQuery = window.matchMedia(largeGalleryQuery);
-  largeQuery.addEventListener("change", callback);
-  return () => {
-    query.removeEventListener("change", callback);
-    largeQuery.removeEventListener("change", callback);
-  };
+  return () => query.removeEventListener("change", callback);
 }
 
 export function MediaGallery({ title, media }: { title: string; media: PortfolioMedia[] }) {
   const [selected, setSelected] = useState<number | null>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
-  const columnCount = useSyncExternalStore(
-    subscribeToGalleryWidth,
-    () => window.matchMedia(largeGalleryQuery).matches ? 3 : window.matchMedia(galleryQuery).matches ? 2 : 1,
-    () => 1,
-  );
-  const canExpand = columnCount > 1;
-  const columns = Array.from({ length: columnCount }, () => [] as { item: PortfolioMedia; index: number }[]);
-  media.forEach((item, index) => columns[index % columnCount].push({ item, index }));
+  const canExpand = useSyncExternalStore(subscribeToGalleryWidth, () => window.matchMedia(galleryQuery).matches, () => false);
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -50,28 +37,24 @@ export function MediaGallery({ title, media }: { title: string; media: Portfolio
 
   return (
     <>
-      <div aria-label={`${title} media gallery`} className="grid grid-cols-1 items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {columns.map((column, columnIndex) => (
-          <div key={columnIndex} className="space-y-6">
-            {column.map(({ item, index }) => {
-              const image = typeof item.src === "string" ? null : (
-                <Image src={item.src} alt={item.alt} placeholder="blur" sizes="(min-width: 1152px) 352px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="h-auto w-full rounded-xs" />
-              );
+      <div aria-label={`${title} media gallery`} className="columns-1 gap-6 sm:columns-2 lg:columns-3">
+        {media.map((item, index) => {
+          const image = typeof item.src === "string" ? null : (
+            <Image src={item.src} alt={item.alt} placeholder="blur" sizes="(min-width: 1152px) 352px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="h-auto w-full rounded-xs" />
+          );
 
-              return (
-                <figure key={typeof item.src === "string" ? item.src : item.src.src}>
-                  {"width" in item ? (
-                    <video src={item.src} aria-label={item.alt} width={item.width} height={item.height} style={{ aspectRatio: `${item.width} / ${item.height}` }} autoPlay loop muted playsInline controls preload="metadata" className="h-auto w-full rounded-xs" />
-                  ) : canExpand ? (
-                    <button type="button" onClick={() => setSelected(index)} aria-label={`Enlarge image: ${item.alt}`} className="block w-full cursor-zoom-in rounded-xs">
-                      {image}
-                    </button>
-                  ) : image}
-                </figure>
-              );
-            })}
-          </div>
-        ))}
+          return (
+            <figure key={typeof item.src === "string" ? item.src : item.src.src} className="mb-6 break-inside-avoid-column">
+              {"width" in item ? (
+                <video src={item.src} aria-label={item.alt} width={item.width} height={item.height} style={{ aspectRatio: `${item.width} / ${item.height}` }} autoPlay loop muted playsInline controls preload="metadata" className="h-auto w-full rounded-xs" />
+              ) : canExpand ? (
+                <button type="button" onClick={() => setSelected(index)} aria-label={`Enlarge image: ${item.alt}`} className="block w-full cursor-zoom-in rounded-xs">
+                  {image}
+                </button>
+              ) : image}
+            </figure>
+          );
+        })}
       </div>
       <dialog
         ref={dialogRef}
