@@ -10,7 +10,7 @@ export function EntryDetail({ entry, section }: { entry: PortfolioEntry; section
         <h2 className="text-3xl font-semibold">{entry.title}</h2>
         {entry.metrics?.length ? (
           <section aria-labelledby={`${entry.id}-metrics`}>
-            <h3 id={`${entry.id}-metrics`} className="text-lg font-medium">Metrics</h3>
+            <h3 id={`${entry.id}-metrics`} className="text-xl font-medium">Metrics</h3>
             <ul className="mt-1 space-y-1">
               {entry.metrics.map((metric) => (
                 <li key={metric} className="flex gap-2">
