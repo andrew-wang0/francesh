@@ -10,7 +10,7 @@ export function EntryList({ entries, section }: { entries: PortfolioEntry[]; sec
         const external = Boolean(entry.href);
 
         return (
-          <li key={entry.id} className="grid grid-cols-1 items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <li key={entry.id} className="grid grid-cols-1 items-start gap-6 sm:grid-cols-2 lg:grid-cols-[0.75fr_1.25fr_1fr]">
             <div className="hidden text-muted-foreground lg:block">
               <p className="text-base">{entry.dates}</p>
               {entry.category && <p className="text-sm text-muted-foreground/75">{entry.category}</p>}
