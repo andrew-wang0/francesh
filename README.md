@@ -19,6 +19,8 @@ Edit `src/data/portfolio.ts` for the name, introduction, LinkedIn URL, experienc
 
 Images live in `public/images`. The header uses a single static image, with no rotation or switcher. Placeholder photographs are from Unsplash; see `public/images/credits.json` for source URLs.
 
+The favicon is the Apple rocket emoji, stored in `src/app/icon.png` and registered automatically by Next.js. Source: [`emoji-datasource-apple` 16.0.0](https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/img/apple/64/1f680.png).
+
 ## Deployment
 
 Import this GitHub repository into Vercel, select the Next.js preset, and use the repository root. `package.json` sets Node.js to `24.x`. No environment variables or custom Vercel configuration are required.
