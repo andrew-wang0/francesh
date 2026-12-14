@@ -45,9 +45,10 @@ export function EntryList({ entries, section }: { entries: PortfolioEntry[]; sec
                 sizes="(min-width: 1024px) 350px, (min-width: 640px) 50vw, 100vw"
                 className="object-cover object-center transition-[filter] duration-200 ease-in-out group-hover:brightness-75 motion-reduce:transition-none"
               />
-              <span data-click-hint aria-hidden="true" className="pointer-events-none absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-xs bg-black/80 px-3 py-1.5 text-sm font-medium text-white shadow-lg motion-safe:animate-pulse">
-                <PiCursorClick className="size-4" />
-                Click
+              <span data-click-hint aria-hidden="true" className="pointer-events-none absolute right-3 bottom-3 inline-flex items-center gap-1.5 rounded-xs bg-black/80 px-3 py-1.5 text-sm font-medium text-white shadow-lg">
+                <span className="absolute inset-0 rounded-xs bg-black/80 motion-safe:animate-ping" />
+                <PiCursorClick className="relative size-4" />
+                <span className="relative">Click</span>
               </span>
             </Link>
           </li>
