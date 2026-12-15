@@ -55,6 +55,7 @@ export type PortfolioEntry = {
   id: string;
   title: string;
   description: string;
+  website?: string;
   metrics?: string[];
   descriptionNote?: string;
   dates: string;
@@ -130,6 +131,7 @@ export const experience: PortfolioEntry[] = [
   {
     id: "uci-rocket-project",
     title: "UCI Rocket Project",
+    website: "https://www.rocket.eng.uci.edu/liquids/",
     description: "Designed test systems for UCI's Rocket Project.",
     metrics: ["4% flight mass reduction", "43% test time reduction", "2800 °C ignition temperature", "100% ignition success"],
     dates: "2024 — 2025",
@@ -161,6 +163,7 @@ export const experience: PortfolioEntry[] = [
   {
     id: "uci-solar-car",
     title: "UCI Solar Car",
+    website: "https://ucisolarcar.org/",
     description: "Simulated stress and impact tests on UCI Solar Car chassis to pass ASC regulations.",
     metrics: ["100% Ascii regulations passed", "1.5% Weight reduction"],
     dates: "2024",
