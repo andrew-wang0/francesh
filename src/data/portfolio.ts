@@ -81,7 +81,7 @@ export const experience: PortfolioEntry[] = [
   {
     id: "ket-rocket-project",
     title: '"Ket" Rocket Project',
-    description: "Built a liquid ethanol gaseous oxygen rocket engine!",
+    description: "Built a liquid ethanol gaseous oxygen rocket engine.",
     metrics: ["89 N thrust", ".01 psi/min leak rate", "5 static fires", "18 cold flows"],
     descriptionNote: "In honor of Charles (Ket)tering.",
     dates: "2024 — Present",
@@ -130,7 +130,7 @@ export const experience: PortfolioEntry[] = [
   {
     id: "uci-rocket-project",
     title: "UCI Rocket Project",
-    description: "Design test systems for UCI's Rocket Project.",
+    description: "Designed test systems for UCI's Rocket Project.",
     metrics: ["4% flight mass reduction", "43% test time reduction", "2800 °C ignition temperature", "100% ignition success"],
     dates: "2024 — 2025",
     category: "Collegiate Project",
@@ -161,7 +161,7 @@ export const experience: PortfolioEntry[] = [
   {
     id: "uci-solar-car",
     title: "UCI Solar Car",
-    description: "Ran stress and impact tests on the chassis to pass ASC regulations.",
+    description: "Simulated stress and impact tests on UCI Solar Car chassis to pass ASC regulations.",
     metrics: ["100% Ascii regulations passed", "1.5% Weight reduction"],
     dates: "2024",
     category: "Collegiate Project",
@@ -178,7 +178,7 @@ export const random: PortfolioEntry[] = [
   {
     id: "rocket-arm-wrestling-device",
     title: "Rocket Arm Wrestling Device",
-    description: "Created device to arm wrestle solid motor rockets.",
+    description: "Created a device to arm wrestle solid motor rockets.",
     dates: "2021",
     category: "Individual Project",
     image: "/images/rocket-arm-wrestling-device/0.jpg",
