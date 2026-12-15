@@ -133,7 +133,7 @@ export const experience: PortfolioEntry[] = [
     title: "UCI Rocket Project",
     website: "https://www.rocket.eng.uci.edu/liquids/",
     description: "Designed test systems for UCI's Rocket Project.",
-    metrics: ["4% flight mass reduction", "43% test time reduction", "2800 °C ignition temperature", "100% ignition success"],
+    metrics: ["4% flight mass reduction", "43% test time reduction", "100% solid igniter ignition success"],
     dates: "2024 — 2025",
     category: "Collegiate Project",
     image: "/images/uci-rocket-project/0.jpg",
