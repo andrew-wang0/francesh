@@ -108,9 +108,9 @@ export const experience: PortfolioEntry[] = [
   },
   {
     id: "nasa-internship",
-    title: "NASA",
+    title: "NASA Ames Research Center",
     description: "Created Python programs and aided test campaigns for NASA rotorcrafts.",
-    metrics: ["87% reduction in post processing time", "33% reduction in test personnel", "11% reduction in rotor test operations"],
+    metrics: ["87% reduction in airfoil simulation post processing time", "33% reduction in rotorcraft test personnel", "11% reduction in rotor test operation time"],
     dates: "2026",
     category: "Internship",
     image: "/images/nasa-internship/thumbnail.svg",
@@ -191,7 +191,7 @@ export const random: PortfolioEntry[] = [
   {
     id: "3-roll-grinder",
     title: "3 Roll Grinder",
-    description: "Built heating and cooling system to increase a 3 roll grinder machine lifespan.",
+    description: "Built a heating/cooling system to increase mechanical lifespan and applicability.",
     dates: "2025",
     category: "Individual Project",
     image: "/images/3-roll-grinder/0.jpg",
